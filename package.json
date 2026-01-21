@@ -1,0 +1,39 @@
+{
+  "name": "tuit_webapp_music",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@diffusion-studio/ffmpeg-js": "^0.2.3",
+    "@distube/ytdl-core": "^4.16.12",
+    "@iconify-json/lucide": "^1.2.82",
+    "@iconify-json/simple-icons": "^1.2.63",
+    "@nuxt/hints": "1.0.0-alpha.5",
+    "@nuxt/image": "2.0.0",
+    "@nuxt/scripts": "0.13.2",
+    "@nuxt/ui": "^4.3.0",
+    "@types/node": "^25.0.9",
+    "@unhead/vue": "^2.0.19",
+    "ffmpeg-static": "^5.3.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "nuxt": "^4.2.2",
+    "tailwindcss": "^4.1.18",
+    "youtube-dl-exec": "^3.0.29",
+    "ytdl-core": "^4.11.5",
+    "ytdl-mp3": "^5.2.2"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.12.1",
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.2.1"
+  },
+  "packageManager": "pnpm@10.26.1"
+}
